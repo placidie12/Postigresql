@@ -1,0 +1,22 @@
+INSERT INTO Books VALUES
+(1, 'The Silent Patient', 'Alex Michaelides', 'Fiction', 20000.00, 150),
+(2, 'Atomic Habits', 'James Clear', 'Self-Help', 18000.00, 90),
+(3, 'The Alchemist', 'Paulo Coelho', 'Fiction', 150000.00, 200),
+(4, 'Clean Code', 'Robert C. Martin', 'Technology', 400000.00, 100),
+(5, 'Rich Dad Poor Dad', 'Robert Kiyosaki', 'Finance', 2500000.00, 102);
+
+
+INSERT INTO Customers VALUES
+(1, 'John', 'Doe', 'john.doe@example.com', '0781234567'),
+(2, 'Alice', 'Johnson', 'alice.johnson@example.com', '0789876543'),
+(3, 'Michael', 'Wilson', 'michael.wilson@example.com', '0784561237'),
+(4, 'Emma', 'Brown', 'emma.brown@example.com', '0783216548'),
+(5, 'David', 'Anderson', 'david.anderson@example.com', '0786547890');
+
+
+INSERT INTO Orders VALUES
+(1, 1, '2025-05-01', 600000.00),
+(2, 2, '2025-06-02', 45000.00),
+(3, 3, '2025-07-03', 755000.00),
+(4, 4, '2025-08-04', 30000.00),
+(5, 5, '2025-09-05', 120000.00);
